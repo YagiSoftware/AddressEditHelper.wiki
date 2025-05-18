@@ -42,7 +42,8 @@ To add the order status widget, go to your store settings > Checkout, and click 
 
 ![customize checkout profile](https://pub-4d5a2197b58d4282a167ca8c4da92989.r2.dev/checkout_profile.png)
 
-Next, select "Order status" page on the top navigation dropdown of the Checkout Editor, and click the "Sections" icon to add app block.
+Next, select "Order status" page on the top navigation dropdown of the Checkout Editor, and click the "Sections" icon to add app block.  
+
 ![Select thank you page](https://pub-4d5a2197b58d4282a167ca8c4da92989.r2.dev/select_order_status.png)
 
 ![Select section](https://pub-4d5a2197b58d4282a167ca8c4da92989.r2.dev/checkout_section.png)
