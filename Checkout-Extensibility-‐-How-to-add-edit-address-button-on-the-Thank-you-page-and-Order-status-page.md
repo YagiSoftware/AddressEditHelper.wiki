@@ -34,7 +34,7 @@ You can customize the success / fail update text, and also the refresh order but
 
 ![Thank you block](https://pub-4d5a2197b58d4282a167ca8c4da92989.r2.dev/thankyoublock3.png)
 
-
+![Customize block](https://pub-4d5a2197b58d4282a167ca8c4da92989.r2.dev/customize_block.gif)
 
 
 
