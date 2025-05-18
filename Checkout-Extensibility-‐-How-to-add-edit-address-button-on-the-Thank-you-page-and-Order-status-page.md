@@ -21,13 +21,20 @@ Next, select "Thank you" page on the top navigation dropdown of the Checkout Edi
 ![Select section](https://pub-4d5a2197b58d4282a167ca8c4da92989.r2.dev/checkout_section.png)
 
 
-Click the "Add app block" at the bottom, and select "Edit Address button" (from Yagi Address Edit Helper)
+Click the "Add app block" at the bottom, and select "**Edit Address button**" (from Yagi Address Edit Helper)
 
 ![Thank you block](https://pub-4d5a2197b58d4282a167ca8c4da92989.r2.dev/thankyoublock1.png)
 
+
+
 ![Thank you block](https://pub-4d5a2197b58d4282a167ca8c4da92989.r2.dev/thankyoublock2.png)
 
+
+You can customize the success / fail update text, and also the refresh order button text (after order shipping address is updated, customer can refresh the order to see the updated shipping address) on the widget.
+
 ![Thank you block](https://pub-4d5a2197b58d4282a167ca8c4da92989.r2.dev/thankyoublock3.png)
+
+
 
 
 
