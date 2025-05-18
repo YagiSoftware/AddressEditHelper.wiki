@@ -7,5 +7,4 @@ Go to the [Settings page of the app](https://admin.shopify.com/apps/380b79ccb051
 
 ![Enable app checkbox](https://pub-4d5a2197b58d4282a167ca8c4da92989.r2.dev/enable_check.png)
 
-
-
+There's two widget available for this app, Thank you page widget and Order status page widget (both allow customer to edit shipping address). "Thank you page" is shown right after the customer places an order, "Order status page" is shown whenever the customer comes back to the order status page. (from order confirmation email etc)
